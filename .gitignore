@@ -1,0 +1,4 @@
+# test output written next to the scripts
+gpu-report-*.txt
+gpu-idle-*.txt
+.work-*/
